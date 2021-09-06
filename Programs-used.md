@@ -6,3 +6,4 @@ I prefer to use Libre/Open Source editors for asset creation. These programs are
 - [Blender](https://blender.org) for 3D Models.
 - [GIMP](https://gimp.org) for editing 2D images. Other programs like Photoshop or Paint.net might work as well.
 - [ImageMagick](https://imagemagick.org) for converting/resizing images via the command line or scripts.
+- [OpenSCAD](https://openscad.org/) for creating & converting 3D Models
