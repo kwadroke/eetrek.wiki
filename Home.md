@@ -1,5 +1,5 @@
 Welcome to the EETrek wiki!
 
-[Install](install.md)
+[Install](Install)
 
-[Convert Models](convertmodels.md)
+[Convert Models](Convert Models)
