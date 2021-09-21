@@ -1,0 +1,1 @@
+HEX Colors for different displays: https://www.thelcars.com/colors.php
